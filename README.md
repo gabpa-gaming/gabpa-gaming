@@ -1,6 +1,7 @@
 # Hi, I'm Gabriel (gabpa)
 
-Aspiring software developer interested in systems programming and building practical tools.  I work primarily with **Rust** and **C++**, but I'm always experimenting with new technologies. 
+Aspiring software developer interested in systems programming and building practical tools.  
+I work primarily with **Rust** and **C++**, but I'm always experimenting with new technologies.
 
 ## Tech Stack
 
@@ -14,26 +15,49 @@ Aspiring software developer interested in systems programming and building pract
 
 ## Currently
 
-- Studying computer science at PJATK
-- Working on GPU programming and multithreading for game logic
-- Experimenting with microcontrollers and electronics
-- Using Linux daily and learning Neovim
+- Studying computer science at PJATK  
+- Using Linux and writing code daily  
+- Board member of Rust Lab PJATK 🦀  
 - Open to collaboration on interesting projects
 
 ## Featured Projects
 
 ### [round](https://github.com/gabpa-gaming/round)
-A minimalistic music player built with Rust and Dioxus.  Features playlist management, file browsing, and support for multiple audio formats. 
+
+A minimalistic music player built with Rust and Dioxus.  
+Features playlist management, file browsing, and support for multiple audio formats.  
+I’ve focused a lot on robustness and on getting the UI to behave well and look good.
 
 ### [sticksandstones](https://github.com/gabpa-gaming/sticksandstones)
-Top-down action roguelike in C++ with procedural generation, destructible terrain, and character progression. 
 
-### [cat-video-hub](https://github.com/gabpa-gaming/cat-video-hub)
-Web application using Java and JavaScript that fetches YouTube videos via the YouTube API, with caching and daily unique selections.  
+Top-down action roguelike in C++ with procedural generation, destructible terrain, and character progression.  
+I've learned a lot with this project, especially modern C++ practices, different approaches to entity programming, and debugging in larger projects.
+
+## WIP Projects / Experiments
+
+These are smaller or unfinished things I tinker with:
+
+#### [cat-video-hub](https://github.com/gabpa-gaming/cat-video-hub)
+
+Web application using Java and JavaScript that fetches YouTube videos via the YouTube API, with caching and daily unique selections.
+
+#### (WIP) Chess engine in Rust
+
+An in-progress chess engine aimed to support variable board sizes and easily adding new pieces.
+
+#### (WIP) Falling sand “chemistry” engine
+
+Prototype simulation with logic running on the GPU.  
+I’d like to add temperature, chemical reactions, and more complex mixing logic.
+
+#### Other projects
+
+Most of the other projects on my GitHub are there for archival purposes.  
+They don't really represent my current coding skills, but they’re interesting to look back on to see how much I've learned since starting programming.
 
 ## Contact
 
-Email:  `[gabriel.zych.dev@gmail.com]`
+Email: `gabriel.zych.dev@gmail.com`
 
 ---
 
