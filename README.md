@@ -22,16 +22,26 @@ I work primarily with **Rust** and **C++**, but I'm always experimenting with ne
 
 ## Featured Projects
 
-### [round](https://github.com/gabpa-gaming/round)
+### [chess-engine](https://github.com/gabpa-gaming/chess-engine)
 
-A minimalistic music player built with Rust and Dioxus.  
-Features playlist management, file browsing, and support for multiple audio formats.  
-I’ve focused a lot on robustness and on getting the UI to behave well and look good.
+A modular chess engine built from scratch in Rust, designed to support configurable board sizes and variants.
+It supports the UCI protocol and includes a Python-based machine-learning module for board evaluation. I experimented with both supervised learning and self-play approaches to train evaluation models.
+The architecture supports variable board sizes; very large boards are not yet fully supported.
 
 ### [sticksandstones](https://github.com/gabpa-gaming/sticksandstones)
 
 Top-down action roguelike in C++ with procedural generation, destructible terrain, and character progression.  
 I've learned a lot with this project, especially modern C++ practices, different approaches to entity programming, and debugging in larger projects.
+
+### [round](https://github.com/gabpa-gaming/round)
+A minimalistic music player built with Rust and Dioxus.  
+Features playlist management, file browsing, and support for multiple audio formats.  
+I’ve focused a lot on robustness and on getting the UI to behave well and look good.
+
+### [master-appointment-system](https://github.com/gabpa-gaming/master-appointment-system)
+
+An event management app I designed and documented from scratch for a university course.
+The full documentation, including UML diagrams, is available [here](https://github.com/gabpa-gaming/master-appointment-system/blob/master/Documentation_PL.pdf). Most of it is in Polish, but the important diagrams are in English.
 
 ## WIP Projects / Experiments
 
@@ -40,10 +50,6 @@ These are smaller or unfinished things I tinker with:
 #### [cat-video-hub](https://github.com/gabpa-gaming/cat-video-hub)
 
 Web application using Java and JavaScript that fetches YouTube videos via the YouTube API, with caching and daily unique selections.
-
-#### (WIP) Chess engine in Rust
-
-An in-progress chess engine aimed to support variable board sizes and easily adding new pieces.
 
 #### (WIP) Falling sand “chemistry” engine
 
