@@ -22,6 +22,12 @@ I work primarily with **Rust** and **C++**, but I'm always experimenting with ne
 
 ## Featured Projects
 
+### [FieldShift](https://github.com/zych3/nasa)
+
+A crop-rotation planning tool for farmers, built by a team of 6 for the NASA Space Apps Challenge 2026, with an ASP.NET Core backend, a Flutter app and PostgreSQL.
+It turns NASA climate and soil data into map overlays (rainfall, frost, soil moisture, erosion) and pulls plot data from land registers to suggest what to plant next.
+I worked on the backend: the map-layers API, the land-register integrations and caching, and I contributed most of the app's  fronted.
+
 ### [chess-engine](https://github.com/gabpa-gaming/chess-engine)
 
 A modular chess engine built from scratch in Rust, designed to support configurable board sizes and variants.
